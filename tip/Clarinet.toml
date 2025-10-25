@@ -1,0 +1,11 @@
+[project]
+name = "tip"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.karaoke]
+path = "contracts/karaoke.clar"
+depends_on = []
